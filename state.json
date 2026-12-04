@@ -1,6 +1,5 @@
 {
  "larmade": [
-  "par:uppsala dt/self service kiosk|norrköping - rejmes/ self service kiosk|2026-08-05|2026-08-21||finspång/volvo|stockholm kungsholmen/self service kiosk|2026-08-20|2026-08-21",
   "par:uppsala dt/self service kiosk|norrköping - rejmes/ self service kiosk|2026-08-05|2026-08-21||linköping (tage rejmes)/ self service kiosk|stockholm arlanda flygplats / self service kiosk|2026-08-20|2026-08-21",
   "par:stockholm kista volvo car retail / self service kiosk|göteborg sörred|2026-08-20|2026-08-21||varberg & self service kiosk|stockholm lidingö / self service kiosk|2026-08-19|2026-08-20",
   "par:uppsala dt/self service kiosk|norrköping - rejmes/ self service kiosk|2026-08-05|2026-08-21||norrköping - rejmes/ self service kiosk|stockholm arlanda flygplats / self service kiosk|2026-08-19|2026-08-21",
@@ -299,7 +298,8 @@
   "par:stockholm haninge (bilia)|nyköping & self service kiosk|2026-11-23|2026-12-02||norrköping - rejmes/ self service kiosk|stockholm söder skanstull/self service kiosk|2026-11-30|2026-12-02",
   "par:stockholm arlanda flygplats / self service kiosk|nyköping & self service kiosk|2026-11-29|2026-12-03||nyköping & self service kiosk|stockholm centralstation / self service kiosk|2026-12-01|2026-12-02",
   "par:uppsala dt/self service kiosk|västerås bilia/self service kiosk|2026-12-01|2026-12-03||eskilstuna / bilia|stockholm arlanda flygplats / self service kiosk|2026-12-01|2026-12-03",
-  "strack:kiruna ap|luleå bilbolaget / self service kiosk|2026-12-03|2026-12-04"
+  "strack:kiruna ap|luleå bilbolaget / self service kiosk|2026-12-03|2026-12-04",
+  "par:stockholm kungsängen self service kiosk|göteborg centralstation|2026-12-07|2026-12-09||göteborg landvetter flygplats / self service kiosk|stockholm arlanda flygplats / self service kiosk|2026-12-11|2026-12-11"
  ],
  "senast_kord": "2026-12-04"
 }
