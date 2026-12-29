@@ -1,9 +1,5 @@
 {
  "larmade": [
-  "par:uppsala dt/self service kiosk|norrköping - rejmes/ self service kiosk|2026-08-05|2026-08-21||finspång/volvo|stockholm centralstation / self service kiosk|2026-08-19|2026-08-21",
-  "par:stockholm täby (bilia)|söderhamn & self service kiosk|2026-08-21|2026-08-22||söderhamn & self service kiosk|stockholm arlanda flygplats / self service kiosk|2026-08-19|2026-08-22",
-  "par:stockholm täby (bilia)|söderhamn & self service kiosk|2026-08-21|2026-08-22||söderhamn & self service kiosk|uppsala dt/self service kiosk|2026-08-19|2026-08-22",
-  "par:stockholm täby (bilia)|helsingborg bildeve / self service kiosk|2026-08-21|2026-08-22||ängelholm bilmånsson / self service kiosk|stockholm nacka (bilia)|2026-08-24|2026-08-26",
   "par:stockholm täby (bilia)|helsingborg bildeve / self service kiosk|2026-08-21|2026-08-22||ängelholm bilmånsson / self service kiosk|stockholm solna bilia & ssk|2026-08-24|2026-08-26",
   "par:stockholm arlanda flygplats / self service kiosk|linköping (tage rejmes)/ self service kiosk|2026-08-21|2026-08-21||finspång/volvo|stockholm centralstation / self service kiosk|2026-08-19|2026-08-21",
   "par:stockholm täby (bilia)|söderhamn & self service kiosk|2026-08-21|2026-08-23||söderhamn & self service kiosk|stockholm arlanda flygplats / self service kiosk|2026-08-19|2026-08-22",
@@ -298,7 +294,12 @@
   "par:uppsala dt/self service kiosk|mora dt|2026-12-16|2026-12-18||mora dt|stockholm östermalmstorg|2026-12-09|2026-12-22",
   "par:stockholm östermalmstorg|mora dt|2026-12-19|2026-12-21||mora dt|stockholm östermalmstorg|2026-12-09|2026-12-22",
   "par:stockholm arlanda flygplats / self service kiosk|örebro tage rejmes / self service kiosk|2027-01-01|2027-03-06||örebro tage rejmes / self service kiosk|stockholm centralstation / self service kiosk|2026-12-21|2027-03-06",
-  "par:stockholm arlanda flygplats / self service kiosk|karlskoga dt|2026-12-27|2027-01-03||karlstad|stockholm arlanda flygplats / self service kiosk|2026-12-28|2026-12-28"
+  "par:stockholm arlanda flygplats / self service kiosk|karlskoga dt|2026-12-27|2027-01-03||karlstad|stockholm arlanda flygplats / self service kiosk|2026-12-28|2026-12-28",
+  "par:stockholm arlanda flygplats / self service kiosk|örebro tage rejmes / self service kiosk|2027-01-06|2027-03-06||örebro tage rejmes / self service kiosk|stockholm arlanda flygplats / self service kiosk|2026-12-28|2027-03-06",
+  "par:stockholm arlanda flygplats / self service kiosk|örebro tage rejmes / self service kiosk|2027-01-06|2027-03-06||örebro tage rejmes / self service kiosk|stockholm segeltorp / self service kiosk|2026-12-29|2027-03-06",
+  "par:stockholm hammarby sjöstad volvo car retail/self service|eskilstuna / bilia|2026-12-29|2026-12-30||eskilstuna / bilia|stockholm centralstation / self service kiosk|2026-12-28|2026-12-30",
+  "par:stockholm arlanda flygplats / self service kiosk|arboga|2027-01-02|2027-01-03||örebro tage rejmes / self service kiosk|stockholm arlanda flygplats / self service kiosk|2026-12-28|2027-03-06",
+  "par:stockholm arlanda flygplats / self service kiosk|arboga|2027-01-02|2027-01-03||örebro tage rejmes / self service kiosk|stockholm segeltorp / self service kiosk|2026-12-29|2027-03-06"
  ],
- "senast_kord": "2026-12-28"
+ "senast_kord": "2026-12-29"
 }
