@@ -1,6 +1,5 @@
 {
  "larmade": [
-  "par:stockholm täby (bilia)|söderhamn & self service kiosk|2026-08-21|2026-08-23||söderhamn & self service kiosk|stockholm arlanda flygplats / self service kiosk|2026-08-19|2026-08-22",
   "par:stockholm täby (bilia)|söderhamn & self service kiosk|2026-08-21|2026-08-23||söderhamn & self service kiosk|uppsala dt/self service kiosk|2026-08-19|2026-08-22",
   "par:stockholm täby (bilia)|bollnäs & self service kiosk|2026-08-21|2026-08-23||söderhamn & self service kiosk|stockholm arlanda flygplats / self service kiosk|2026-08-19|2026-08-22",
   "par:stockholm täby (bilia)|bollnäs & self service kiosk|2026-08-21|2026-08-23||söderhamn & self service kiosk|uppsala dt/self service kiosk|2026-08-19|2026-08-22",
@@ -299,7 +298,8 @@
   "par:stockholm arlanda flygplats / self service kiosk|arboga|2027-01-02|2027-01-03||örebro tage rejmes / self service kiosk|stockholm arlanda flygplats / self service kiosk|2026-12-28|2027-03-06",
   "par:stockholm arlanda flygplats / self service kiosk|arboga|2027-01-02|2027-01-03||örebro tage rejmes / self service kiosk|stockholm segeltorp / self service kiosk|2026-12-29|2027-03-06",
   "strack:kiruna ap|luleå flygplats / self service kiosk|2026-12-29|2026-12-30",
-  "strack:gällivare dt|luleå bilbolaget / self service kiosk|2027-01-04|2027-01-08"
+  "strack:gällivare dt|luleå bilbolaget / self service kiosk|2027-01-04|2027-01-08",
+  "strack:kiruna ap|luleå flygplats / self service kiosk|2027-01-04|2027-01-05"
  ],
  "senast_kord": "2026-12-30"
 }
